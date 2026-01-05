@@ -1,0 +1,139 @@
+body {
+  color: whitesmoke;
+  background: linear-gradient(135deg, #1f5f5a 0%, #3f7f8f 45%, #6fafc1 100%);
+  font-family: "Manrope", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  font-size: 1em;
+  margin: 0;
+}
+
+.title {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  font-size: 1.1em;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(10px);
+  padding: 10px 0;
+  font-size: .8em;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 45px;
+  gap: 50px;
+}
+
+.nav-items {
+  display: flex;
+  gap: 45px;
+  margin-left: 60px;
+  margin-right: auto;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 40px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+}
+
+ul li {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: whitesmoke;
+  line-height: 1.5em;
+}
+
+main {
+  background-image: url("images/hero-image.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 75px;
+}
+
+.about-us, .info {
+  flex: 1;
+  max-width: 45ch;
+}
+
+.about-us{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.about-us h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.about-us p {
+  margin: 5px 0;
+}
+
+.about-us a {
+  margin: 10px 0;
+}
+
+.about-us i {
+  margin: 0 10px;
+}
+
+.info p {
+  line-height: 1.7;
+  font-size: 1.1em;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: #c1e6de;
+  padding-top: 275px;
+ /* cool, green-tinted off-white */
+}
+
+.inner-features, .info-features {
+  flex: 1;
+  max-width: 45ch;
+}
+
+.inner-features{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.inner-features h1 {
+  font-size: 3.5em;
+  margin: 0;
+}
+
+.inner-features p {
+  margin: 5px 0;
+}
+
+
+.info-features p {
+  line-height: 1.7;
+  font-size: 1.1em;
+}
